@@ -57,14 +57,14 @@ section{padding:46px 0}
 
 /* ---------- cards ---------- */
 .cards{display:grid;gap:18px;grid-template-columns:1fr}
-.card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 1px 2px rgba(20,33,29,.04),0 10px 24px rgba(20,33,29,.05)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 1px 2px rgba(20,33,29,.04),0 10px 24px rgba(20,33,29,.05)}
 .shot{position:relative;background:#eef1ef;aspect-ratio:16/9;overflow:hidden}
 .shot img{width:100%;height:100%;object-fit:cover;object-position:top center}
 .tagline{position:absolute;top:10px;inset-inline-start:10px;background:rgba(15,61,52,.9);color:#fff;font-size:12px;font-weight:700;padding:5px 11px;border-radius:999px}
-.card .body{padding:16px 18px 18px}
+.card .body{padding:16px 18px 18px;display:flex;flex-direction:column;flex:1}
 .card h3{font-size:18px}
 .card p{color:var(--muted);font-size:14.5px;margin-top:6px}
-.card .go{display:inline-flex;align-items:center;gap:6px;margin-top:14px;color:var(--brand);font-weight:700;text-decoration:none;font-size:15px;border-bottom:2px solid var(--accent);padding-bottom:2px}
+.card .go{display:inline-flex;align-items:center;gap:6px;margin-top:auto;padding-top:14px;color:var(--brand);font-weight:700;text-decoration:none;font-size:15px;border-bottom:2px solid var(--accent);padding-bottom:2px}
 
 /* ---------- what I do ---------- */
 .does{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
